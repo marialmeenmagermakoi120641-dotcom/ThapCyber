@@ -17,3 +17,7 @@ __pycache__/
 .env
 *.jks
 app/release/
+# Python backend
+backend/.venv/
+backend/__pycache__/
+backend/*.db
